@@ -1,125 +1,109 @@
-<!--
-  GitHub Profile README
-  Repository: https://github.com/adityaverma009/adityaverma009
-  Replace this file with README.md in your profile repository.
---><!-- ======================== HERO ======================== -->
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0F766E&height=230&section=header&text=ADITYA%20VERMA&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20ML%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=16&descAlignY=60&animation=fadeIn"
-    alt="Aditya Verma - AI and ML, Software Development"
-    width="100%"
-  />
-</p><p align="center">
-  <a href="https://github.com/adityaverma009">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence+%26+ML;Building+with+Python+and+other+technologies;Turning+ideas+into+practical+projects;Learning%2C+building%2C+and+improving+every+day" alt="Animated introduction" />
-  </a>
-</p><p align="center">
-  <a href="https://github.com/adityaverma009">
-    <img src="https://komarev.com/ghpvc/?username=adityaverma009&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile views" />
-  </a>
-  <a href="https://github.com/adityaverma009?tab=followers">
-    <img src="https://img.shields.io/github/followers/adityaverma009?style=for-the-badge&logo=github&label=FOLLOWERS&color=0E9F8A" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/adityaverma009" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-@adityaverma009-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub username" />
-  </a>
-</p>👨‍💻 About Me
-class AdityaVerma:
-    def __init__(self):
-        self.name = "Aditya Verma"
-        self.username = "adityaverma009"
-        self.location = "India 🇮🇳"
-        self.interests = ["Artificial Intelligence", "Machine Learning", "Python"]
-        self.goal = "Build useful things and keep learning"
+👋 Welcome to my GitHub Profile!
 
-    def say_hi(self):
-        print("Thanks for visiting my GitHub profile!")
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🐍 Enjoy working with Python, data tools, and software development.
-- 🧩 Like exploring new technologies and turning ideas into practical projects.
-- 🌱 Always learning, experimenting, and improving my skills.
-- 📌 Explore my work: Repositories
-🤝 Let's Connect
-## 🤝 Let's Connect
+<h3 align="center">✨ Hi, I'm Aditya Verma ✨</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adityaverma009/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Verma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/nvmadiee/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-nvmadiee-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.kaggle.com/adityavermadotai" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-  <a href="https://github.com/adityaverma009" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-adityaverma009-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+Computer+Science+%26+Engineering;AI+%26+Machine+Learning+Enthusiast;Passionate+Developer;Always+Learning+Something+New!" alt="Typing SVG" />
 </p>
-</p>📊 GitHub Analytics
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fadityaverma009&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&logo=github&style=for-the-badge&color=6C63FF"
-    alt="Public repository count"
-  />
-  <img
-    src="https://img.shields.io/github/followers/adityaverma009?label=FOLLOWERS&logo=github&style=for-the-badge&color=0E9F8A"
-    alt="Follower count"
-  />
-</p><p align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=adityaverma009&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics including commits, stars, and contributions" />
-  </a>
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=adityaverma009&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-  </a>
-</p>⭐ The statistics card includes repository activity such as commits and stars. Counts are based on the public data available to the statistics service.
 
-🔥 Contribution Streak
 <p align="center">
-  <a href="https://github.com/adityaverma009">
-    <img src="https://streak-stats.demolab.com?user=adityaverma009&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak" />
-  </a>
-</p>📈 Contribution Activity & Commit Graph
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github.pumbas.net/api/contributions/adityaverma009?colour=8B5CF6&bgColour=0D1117&dotColour=22D3EE&days=365"
-    />
-    <img
-      src="https://github.pumbas.net/api/contributions/adityaverma009?colour=6C63FF&bgColour=FFFFFF&dotColour=0E9F8A&days=365"
-      alt="Daily GitHub contribution activity over the past year"
-      width="100%"
-    />
-  </picture>
-</p>🚀 Featured Projects
-<p align="center">
-  <a href="https://github.com/adityaverma009?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
-  </a>
-  <a href="https://github.com/adityaverma009?tab=projects">
-    <img src="https://img.shields.io/badge/GitHub%20Projects-0E9F8A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" />
-  </a>
-</p><!--
-  FEATURED PROJECT CARD TEMPLATE
-  When you choose projects to showcase, uncomment and duplicate this block.
+<img src="https://komarev.com/ghpvc/?username=adityaverma009&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/adityaverma009?label=Followers&style=for-the-badge&color=blue" />
+</p>
 
-  <p align="center">
-    <a href="https://github.com/adityaverma009/REPOSITORY_NAME">
-      <img src="https://github-stats-extended.vercel.app/api/pin/?username=adityaverma009&repo=REPOSITORY_NAME&theme=tokyonight&hide_border=true" alt="REPOSITORY_NAME" />
-    </a>
-  </p>
-  <p align="center">Write a one-line description of the project here.</p>
--->💬 A Little Reminder
+🙋‍♂️ ABOUT ME
+
+<h3 align="center">Hello! I'm Aditya Verma 👋</h3>
+
+<h4 align="center">🎓 B.Tech | Computer Science & Engineering (AI & ML)</h4>
+
 <p align="center">
-  <i>“Great things are built one line of code at a time.”</i>
-</p><p align="center">
-  Thanks for stopping by! ⭐ Feel free to explore my repositories and connect.
-</p><p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0F766E&height=120&section=footer"
-    alt="Decorative footer wave"
-    width="100%"
-  />
+I am a technology enthusiast passionate about Artificial Intelligence,
+Machine Learning, and building innovative projects.
+</p>
+
+<p align="center">
+I enjoy exploring new technologies, solving problems, and continuously
+improving my development skills.
+</p>
+
+<p align="center">
+🔭 Exploring AI & Machine Learning <br/>
+🌱 Learning Python & Programming <br/>
+💡 Interested in AI, Software Development & Innovation <br/>
+🚀 Building Interesting Technology Projects <br/>
+📍 Kolkata, India
+</p>
+
+⚡ TECHNOLOGIES & TOOLS
+💻 Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,java" />
+</p>
+
+🧠 AI & MACHINE LEARNING
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
+
+🛠️ Development Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+</p>
+
+🎨 Design & Creative Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=figma,blender,photoshop,illustrator,unreal" />
+</p>
+
+📊 GITHUB ANALYTICS
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityaverma009&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=adityaverma009&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaverma009&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+🏆 GITHUB TROPHIES
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=adityaverma009&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+</p>
+
+🐍 CONTRIBUTION ACTIVITY
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/adityaverma009/adityaverma009/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+🤝 CONNECT WITH ME
+
+<p align="center">
+<a href="https://www.instagram.com/nvmadiee/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-nvmadiee-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/adityaverma009/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Aditya%20Verma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/adityaverma009" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-adityaverma009-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+<h3 align="center">💫 Thanks for visiting my profile!</h3>
+
+<p align="center">
+<i>"Code. Learn. Build. Repeat."</i> 🚀
 </p>
