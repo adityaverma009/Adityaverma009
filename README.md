@@ -34,7 +34,7 @@ B.Tech CSE (AI & ML)| Artificial Intelligence| Software Development
 <h2 align="center">📈 CONTRIBUTION ACTIVITY</h2><div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adityaverma009&bg_color=0D1117&color=8B5CF6&line=22D3EE&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" /></div>---
 
 <h2 align="center">🐍 CONTRIBUTION SNAKE</h2><div align="center"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityaverma009/adityaverma009/output/github-contribution-grid-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adityaverma009/adityaverma009/output/github-contribution-grid-snake.svg" /><img width="100%" src=## 🐍 My GitHub Contribution Snake
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityaverma009/adityaverma009/output/github-contribution-grid-snake-dark.svg" /><source srcset="https://raw.githubusercontent.com/adityaverma009/adityaverma009/output/github-contribution-grid-snake.svg" /><img width="100%" src=##
 
 ![GitHub Snake](https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg) /></picture></div>---
 
